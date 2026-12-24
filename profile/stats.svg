@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Estat&#237;sticas do GitHub de Henrique Gon&#231;alves, Rank: C</title>
-        <desc id="descId">Total de estrelas: 0, Total de Commits  : 367, Total de PRs: 2, Total de Issues: 2, Contribuiu para (ano passado): 1</desc>
+        <title id="titleId">Estat&#237;sticas do GitHub de Henrique Gon&#231;alves Rodrigues, Rank: C</title>
+        <desc id="descId">Total de estrelas: 0, Total de Commits  : 376, Total de PRs: 2, Total de Issues: 2, Contribuiu para (ano passado): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 228.59922307186946;
+        stroke-dashoffset: 228.39723550365792;
       }
     }
   
@@ -133,7 +133,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >Estat&#237;sticas do GitHub de Henrique Gon&#231;alves</text>
+      >Estat&#237;sticas do GitHub de Henrique Gon&#231;alves Rodrigues</text>
     </g>
       </g>
     
@@ -184,7 +184,7 @@
         x="274.01"
         y="12.5"
         data-testid="commits"
-      >367</text>
+      >376</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
